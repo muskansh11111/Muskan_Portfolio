@@ -1,5 +1,5 @@
 import "./App.css";
-  import myPhoto from "./muskan.png";
+ 
 function App() {
   return (
     <div className="App">
