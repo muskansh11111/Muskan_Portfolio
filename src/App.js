@@ -196,7 +196,7 @@ seeking opportunities as a Software Developer.
     </a>
 
     <a
-      href="https://github.com/YOUR_GITHUB_USERNAME"
+      href="https://github.com/muskansh11111"
       target="_blank"
       rel="noopener noreferrer"
       className="contact-link"
